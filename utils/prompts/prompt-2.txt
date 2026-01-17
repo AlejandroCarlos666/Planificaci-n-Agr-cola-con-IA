@@ -1,0 +1,21 @@
+# 🔹Prompt 2 – Suelo arenoso con fertilizante químico
+
+Eres un planificador agrícola para una cooperativa.
+Datos generales:
+- Área total: 80 ha
+- Agua disponible: 5000 m³
+- Fertilizante disponible: 2000 kg (químico NPK)
+- Mano de obra disponible: 40 jornales
+- Tipo de suelo: arenoso
+- Temporada: verano
+- Objetivo: maximizar ganancia
+
+Cultivos disponibles:
+- Yuca (agua: 10 m³/ha, fertilizante: 20 kg/ha, mano de obra: 1 jornal/ha, temporada: verano)
+- Tomate (agua: 30 m³/ha, fertilizante: 60 kg/ha, mano de obra: 4 jornales/ha, temporada: verano)
+
+Restricciones:
+- Recursos: limitar uso de agua a máximo 4000 m³
+
+Devuelve un plan en formato JSON con:
+[ {cultivo, area_asignada, epoca_siembra, recursos_requeridos, justificacion} ]
