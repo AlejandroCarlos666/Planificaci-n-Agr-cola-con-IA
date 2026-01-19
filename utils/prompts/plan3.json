@@ -1,0 +1,44 @@
+{
+  "datos": {
+    "area_total": 150,
+    "agua_disponible": 6000,
+    "fertilizante_disponible": 2000,
+    "fertilizante_tipo": "mixto",
+    "mano_obra_disponible": 100,
+    "tipo_suelo": "arenoso",
+    "temporada": "otoño",
+    "objetivo": "maximizar ganancia"
+  },
+  "cultivos_disponibles": [
+    {
+      "nombre": "yuca",
+      "requerimientos_agua": 15,
+      "requerimientos_fertilizante": 25,
+      "mano_obra_necesaria": 2,
+      "temporada_siembra": "otoño",
+      "rendimiento_estimado": 4.0
+    },
+    {
+      "nombre": "tomate",
+      "requerimientos_agua": 35,
+      "requerimientos_fertilizante": 60,
+      "mano_obra_necesaria": 4,
+      "temporada_siembra": "primavera",
+      "rendimiento_estimado": 7.0
+    },
+    {
+      "nombre": "papa",
+      "requerimientos_agua": 40,
+      "requerimientos_fertilizante": 80,
+      "mano_obra_necesaria": 5,
+      "temporada_siembra": "invierno",
+      "rendimiento_estimado": 10.0
+    }
+  ],
+  "restricciones": [
+    {
+      "tipo": "rotación",
+      "descripcion": "No sembrar papa en la misma parcela más de dos ciclos consecutivos"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "datos": {
+    "area_total": 75,
+    "agua_disponible": 2500,
+    "fertilizante_disponible": 800,
+    "fertilizante_tipo": "químico",
+    "mano_obra_disponible": 40,
+    "tipo_suelo": "arcilloso",
+    "temporada": "verano",
+    "objetivo": "mantener salud del suelo"
+  },
+  "cultivos_disponibles": [
+    {
+      "nombre": "arroz",
+      "requerimientos_agua": 50,
+      "requerimientos_fertilizante": 70,
+      "mano_obra_necesaria": 5,
+      "temporada_siembra": "verano",
+      "rendimiento_estimado": 5.0
+    },
+    {
+      "nombre": "soya",
+      "requerimientos_agua": 25,
+      "requerimientos_fertilizante": 45,
+      "mano_obra_necesaria": 3,
+      "temporada_siembra": "otoño",
+      "rendimiento_estimado": 2.8
+    }
+  ],
+  "restricciones": [
+    {
+      "tipo": "recursos",
+      "descripcion": "Limitar uso de agua a máximo 2000 m³"
+    },
+    {
+      "tipo": "suelo",
+      "descripcion": "Evitar cultivos que requieran suelos arenosos"
+    }
+  ]
+}

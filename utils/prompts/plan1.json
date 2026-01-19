@@ -1,0 +1,37 @@
+
+{
+  "datos": {
+    "area_total": 100,
+    "agua_disponible": 4000,
+    "fertilizante_disponible": 1200,
+    "fertilizante_tipo": "orgánico",
+    "mano_obra_disponible": 60,
+    "tipo_suelo": "franco",
+    "temporada": "primavera",
+    "objetivo": "maximizar rendimiento"
+  },
+  "cultivos_disponibles": [
+    {
+      "nombre": "maíz",
+      "requerimientos_agua": 30,
+      "requerimientos_fertilizante": 50,
+      "mano_obra_necesaria": 4,
+      "temporada_siembra": "primavera",
+      "rendimiento_estimado": 6.5
+    },
+    {
+      "nombre": "frijol",
+      "requerimientos_agua": 20,
+      "requerimientos_fertilizante": 40,
+      "mano_obra_necesaria": 3,
+      "temporada_siembra": "verano",
+      "rendimiento_estimado": 3.2
+    }
+  ],
+  "restricciones": [
+    {
+      "tipo": "rotación",
+      "descripcion": "No repetir maíz en la misma parcela dos años seguidos"
+    }
+  ]
+}
